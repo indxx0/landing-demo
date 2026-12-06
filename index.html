@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автосервис «Гараж 24» — Честный ремонт и ТО с гарантией</title>
+  <meta name="description" content="Диагностика, ТО, ремонт двигателя, подвески и электрики. Точная смета до начала работ и фотоотчёт каждого этапа в Telegram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__badge">24</span>
+        <span class="logo__text">ГАРАЖ <strong>24</strong></span>
+      </a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#prices" class="nav__link">Цены</a>
+        <a href="#reviews" class="nav__link">Отзывы</a>
+        <a href="#faq" class="nav__link">Вопросы</a>
+        <a href="#booking" class="nav__link nav__link--cta">Записаться</a>
+      </nav>
+
+      <div class="header__contacts">
+        <a href="tel:+79990002424" class="header__phone">+7 (999) 000-24-24</a>
+        <span class="header__hours">Ежедневно 08:00 – 22:00</span>
+      </div>
+
+      <button class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Честный автосервис:<br>
+            <span>смета до ремонта</span> и фотоотчёт в мессенджер
+          </h1>
+          <p class="hero__subtitle">
+            Плановое ТО, компьютерная диагностика, подвеска, тормоза и ДВС для иномарок и отечественных авто. Не навязываем лишних работ — показываем проблему на фото и видео.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#booking" class="btn btn--primary">Записаться на диагностику</a>
+            <a href="#prices" class="btn btn--ghost">Смотреть прайс</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <div class="stat__num">12 мес.</div>
+              <div class="stat__label">Гарантия в заказ-наряде</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">30 мин</div>
+              <div class="stat__label">Компьютерная диагностика</div>
+            </div>
+            <div class="stat">
+              <div class="stat__num">4.9 ★</div>
+              <div class="stat__label">Средняя оценка клиентов</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card">
+          <div class="card-badge">Акция первого визита</div>
+          <h2 class="card-title">Бесплатная диагностика ходовой при ТО</h2>
+          <p class="card-desc">Оставьте номер и марку авто — мастер перезвонит в течение 10 минут, назовёт точную стоимость и предложит свободное окно.</p>
+          <ul class="card-list">
+            <li>✔ 4 подъёмника и дилерские сканеры</li>
+            <li>✔ Запчасти со склада или ваши без наценок</li>
+            <li>✔ Уютная зона ожидания с кофе и Wi-Fi</li>
+          </ul>
+          <a href="#booking" class="btn btn--primary btn--full">Рассчитать стоимость</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Направления работы</span>
+          <h2 class="section__title">Основные услуги сервиса</h2>
+          <p class="section__subtitle">Нажмите на любую карточку, чтобы сразу подставить услугу в форму записи.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__icon">01</div>
+            <h3>Плановое ТО</h3>
+            <p>Замена масла, масляного, воздушного и салонного фильтров, проверка жидкостей и сброс межсервисного интервала.</p>
+            <div class="service-card__footer">
+              <span class="price">от 1 500 ₽</span>
+              <button class="btn-link select-service" data-service="Плановое ТО">Выбрать →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">02</div>
+            <h3>Компьютерная диагностика</h3>
+            <p>Чтение ошибок всех электронных блоков, проверка датчиков в реальном времени, расшифровка и план устранения.</p>
+            <div class="service-card__footer">
+              <span class="price">от 1 200 ₽</span>
+              <button class="btn-link select-service" data-service="Компьютерная диагностика">Выбрать →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">03</div>
+            <h3>Подвеска и тормоза</h3>
+            <p>Замена колодок, дисков, стоек амортизатора, шаровых, сайлентблоков, прокачка тормозной системы.</p>
+            <div class="service-card__footer">
+              <span class="price">от 1 000 ₽</span>
+              <button class="btn-link select-service" data-service="Ремонт подвески и тормозов">Выбрать →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">04</div>
+            <h3>Двигатель и ГРМ</h3>
+            <p>Замена ремней и цепей ГРМ, прокладок, свечей, промывка инжектора, эндоскопия цилиндров.</p>
+            <div class="service-card__footer">
+              <span class="price">от 4 500 ₽</span>
+              <button class="btn-link select-service" data-service="Ремонт ДВС и замена ГРМ">Выбрать →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">05</div>
+            <h3>Автокондиционеры</h3>
+            <p>Проверка герметичности, вакуумирование, заправка фреоном R134a / R1234yf и антибактериальная обработка.</p>
+            <div class="service-card__footer">
+              <span class="price">от 2 200 ₽</span>
+              <button class="btn-link select-service" data-service="Заправка автокондиционера">Выбрать →</button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__icon">06</div>
+            <h3>Осмотр авто перед покупкой</h3>
+            <p>Комплексная проверка кузова толщиномером, двигателя, КПП, подвески на подъёмнике и блоков управления.</p>
+            <div class="service-card__footer">
+              <span class="price">от 3 000 ₽</span>
+              <button class="btn-link select-service" data-service="Осмотр авто перед покупкой">Выбрать →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="prices">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Прозрачная смета</span>
+          <h2 class="section__title">Популярные работы и цены</h2>
+          <p class="section__subtitle">Цена фиксируется до старта работ и не растёт в процессе.</p>
+        </div>
+
+        <div class="price-table-wrap">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Наименование работы</th>
+                <th>Среднее время</th>
+                <th>Стоимость</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Замена масла ДВС и фильтра (со снятием защиты)</td>
+                <td>40 мин</td>
+                <td class="td-price">1 500 ₽</td>
+                <td><button class="btn-mini select-service" data-service="Замена масла ДВС">Записаться</button></td>
+              </tr>
+              <tr>
+                <td>Замена передних тормозных колодок</td>
+                <td>45 мин</td>
+                <td class="td-price">от 1 400 ₽</td>
+                <td><button class="btn-mini select-service" data-service="Замена тормозных колодок">Записаться</button></td>
+              </tr>
+              <tr>
+                <td>Диагностика ходовой части на подъёмнике</td>
+                <td>30 мин</td>
+                <td class="td-price">900 ₽</td>
+                <td><button class="btn-mini select-service" data-service="Диагностика ходовой">Записаться</button></td>
+              </tr>
+              <tr>
+                <td>Компьютерная диагностика с распечаткой кодов</td>
+                <td>30 мин</td>
+                <td class="td-price">1 200 ₽</td>
+                <td><button class="btn-mini select-service" data-service="Компьютерная диагностика">Записаться</button></td>
+              </tr>
+              <tr>
+                <td>Замена свечей зажигания (рядный 4-цил. мотор)</td>
+                <td>30 мин</td>
+                <td class="td-price">от 1 200 ₽</td>
+                <td><button class="btn-mini select-service" data-service="Замена свечей зажигания">Записаться</button></td>
+              </tr>
+              <tr>
+                <td>Замена комплекта ремня / цепи ГРМ</td>
+                <td>3–5 часов</td>
+                <td class="td-price">от 6 500 ₽</td>
+                <td><button class="btn-mini select-service" data-service="Замена комплекта ГРМ">Записаться</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Репутация</span>
+          <h2 class="section__title">Что говорят клиенты</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Приезжал с непонятным стуком спереди на Kia Rio. В другом месте насчитали полподвески, здесь подняли, сняли видео в Telegram — оказалась одна стойка стабилизатора. Сделали за час, всё чётко.»</p>
+            <div class="review-card__author">Андрей К. • Kia Rio</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Делал большое ТО на Octavia перед трассой. Масло, фильтры, тормозную поменяли, старые расходники положили в багажник, гарантию в заказ-наряде выписали. Буду обслуживаться тут.»</p>
+            <div class="review-card__author">Дмитрий М. • Skoda Octavia</div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">«Записывалась через сайт вечером, утром уже перезвонили и согласовали запчасти. Понравилось, что заранее известна итоговая сумма и ничего не навязывают.»</p>
+            <div class="review-card__author">Елена В. • Hyundai Creta</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__eyebrow">Частые вопросы</span>
+          <h2 class="section__title">Ответы до вашего визита</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Можно ли приехать со своими запчастями?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Да, без проблем. Никакой наценки за установку ваших запчастей нет. Если затрудняетесь с подбором артикула — подберём и закажем сами по оптовым ценам партнёров.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Даёте ли гарантию и документы для отчётности?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>На все выполненные работы выдаётся заказ-наряд с чеком и гарантией 12 месяцев (или 20 000 км пробега). Возможна оплата картой, наличными и по счёту.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Как быстро примут машину, если проблема срочная?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>В среднем принимаем в день обращения или на следующее утро. Оставьте заявку в форме ниже и отметьте срочность — подберём ближайшее окно.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Что если в процессе найдутся скрытые неисправности?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Мастер фотографирует или снимает видео узла и отправляет вам в Telegram/WhatsApp с расчётом. Никакие дополнительные работы не выполняются без вашего явного согласия.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="container booking__grid">
+        <div class="booking__info">
+          <span class="section__eyebrow">Онлайн-запись</span>
+          <h2 class="section__title">Запишитесь на удобное время</h2>
+          <p class="booking__desc">Заявка отправляется напрямую мастеру-приёмщику. Для этого демо-сайта форма настроена на тестовый режим — вы сразу увидите структуру отправляемого уведомления в Telegram.</p>
+
+          <div class="contact-boxes">
+            <div class="contact-box">
+              <strong>Адрес боксов</strong>
+              <span>г. Москва, ул. Промышленная, д. 14, стр. 2 (демо-адрес)</span>
+            </div>
+            <div class="contact-box">
+              <strong>График работы</strong>
+              <span>Ежедневно с 08:00 до 22:00 без выходных</span>
+            </div>
+            <div class="contact-box">
+              <strong>Телефон и мессенджеры</strong>
+              <span>+7 (999) 000-24-24 • Telegram / WhatsApp</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <h3>Оставить заявку</h3>
+
+          <label class="field">
+            <span>Ваше имя</span>
+            <input type="text" name="name" id="clientName" placeholder="Например, Алексей" required>
+          </label>
+
+          <label class="field">
+            <span>Телефон</span>
+            <input type="tel" name="phone" id="clientPhone" placeholder="+7 (999) 123-45-67" required>
+          </label>
+
+          <label class="field">
+            <span>Марка и модель авто</span>
+            <input type="text" name="car" id="clientCar" placeholder="Например, Kia Rio 2019" required>
+          </label>
+
+          <label class="field">
+            <span>Услуга или описание проблемы</span>
+            <input type="text" name="service" id="clientService" placeholder="Плановое ТО / стук в подвеске">
+          </label>
+
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь на обработку контактных данных для связи.</p>
+
+          <div class="form-status" id="formStatus" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© 2026 Автосервис «Гараж 24» — Демонстрационный лендинг для портфолио.</div>
+      <div>Чистый HTML5 / CSS3 / Vanilla JS • Быстрая загрузка и мобильная адаптация</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
